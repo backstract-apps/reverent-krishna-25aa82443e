@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: reverent-krishna-25aa82443e-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: reverent-krishna-25aa82443e
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
